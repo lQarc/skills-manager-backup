@@ -6,6 +6,6 @@
   "tools": {
     "claude_code": false,
     "codex": false,
-    "github_copilot": true
+    "github_copilot": false
   }
 }
