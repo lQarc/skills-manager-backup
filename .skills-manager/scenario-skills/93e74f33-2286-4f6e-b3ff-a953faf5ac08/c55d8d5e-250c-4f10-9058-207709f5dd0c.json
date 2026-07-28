@@ -3,5 +3,9 @@
   "scenario_id": "93e74f33-2286-4f6e-b3ff-a953faf5ac08",
   "skill_id": "c55d8d5e-250c-4f10-9058-207709f5dd0c",
   "sort_order": 2,
-  "tools": {}
+  "tools": {
+    "claude_code": false,
+    "codex": false,
+    "github_copilot": true
+  }
 }
