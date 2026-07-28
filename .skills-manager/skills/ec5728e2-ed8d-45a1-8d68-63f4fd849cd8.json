@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ec5728e2-ed8d-45a1-8d68-63f4fd849cd8",
+  "path": "star-rna-seq-aligner",
+  "path_key": "star-rna-seq-aligner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/alignment/star-rna-seq-aligner",
+    "branch": null
+  }
+}

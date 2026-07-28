@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "34558b51-244c-4eac-896b-53b63cbaf95d",
+  "path": "scikit-learn-machine-learning",
+  "path_key": "scikit-learn-machine-learning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/scientific-computing/scikit-learn-machine-learning",
+    "branch": null
+  }
+}

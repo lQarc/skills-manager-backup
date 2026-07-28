@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f19acd18-f0b6-4351-9644-18d5405a9c17",
+  "path": "diffdock",
+  "path_key": "diffdock",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/structural-biology-drug-discovery/diffdock",
+    "branch": null
+  }
+}

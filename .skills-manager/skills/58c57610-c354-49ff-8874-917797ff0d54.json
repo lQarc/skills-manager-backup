@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "58c57610-c354-49ff-8874-917797ff0d54",
+  "path": "monarch-database",
+  "path_key": "monarch-database",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/databases/monarch-database",
+    "branch": null
+  }
+}

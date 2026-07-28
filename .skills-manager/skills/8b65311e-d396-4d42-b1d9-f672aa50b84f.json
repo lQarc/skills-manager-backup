@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8b65311e-d396-4d42-b1d9-f672aa50b84f",
+  "path": "vcf-variant-filtering",
+  "path_key": "vcf-variant-filtering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/variant/vcf-variant-filtering",
+    "branch": null
+  }
+}

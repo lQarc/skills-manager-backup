@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2ba995e7-1143-4fac-90f0-bcc45d19dcaf",
+  "path": "scikit-image-processing",
+  "path_key": "scikit-image-processing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/cell-biology/scikit-image-processing",
+    "branch": null
+  }
+}

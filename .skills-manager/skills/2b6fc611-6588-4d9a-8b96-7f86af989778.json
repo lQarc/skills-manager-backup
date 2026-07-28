@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2b6fc611-6588-4d9a-8b96-7f86af989778",
+  "path": "biopython-sequence-analysis",
+  "path_key": "biopython-sequence-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/biopython-sequence-analysis",
+    "branch": null
+  }
+}

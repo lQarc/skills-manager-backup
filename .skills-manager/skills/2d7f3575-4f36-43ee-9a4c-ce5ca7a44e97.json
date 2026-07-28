@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d7f3575-4f36-43ee-9a4c-ce5ca7a44e97",
+  "path": "nature-figure-guide",
+  "path_key": "nature-figure-guide",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/scientific-writing/nature-figure-guide",
+    "branch": null
+  }
+}

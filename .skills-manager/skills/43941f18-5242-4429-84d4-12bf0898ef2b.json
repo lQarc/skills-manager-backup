@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "43941f18-5242-4429-84d4-12bf0898ef2b",
+  "path": "opencv-bioimage-analysis",
+  "path_key": "opencv-bioimage-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/cell-biology/opencv-bioimage-analysis",
+    "branch": null
+  }
+}

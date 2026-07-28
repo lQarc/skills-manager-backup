@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "522f0e2f-b268-4499-9efc-f9b3c748fb73",
+  "path": "lancet-figure-guide",
+  "path_key": "lancet-figure-guide",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/scientific-writing/lancet-figure-guide",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6ead65ee-41ad-4e1b-bf94-9b3ff6397bb7",
+  "path": "cnvkit-copy-number",
+  "path_key": "cnvkit-copy-number",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/variant/cnvkit-copy-number",
+    "branch": null
+  }
+}

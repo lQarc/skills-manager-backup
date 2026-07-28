@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "efe000b9-2090-413b-8eb1-c433252053a4",
+  "path": "pyhealth",
+  "path_key": "pyhealth",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/scientific-computing/pyhealth",
+    "branch": null
+  }
+}

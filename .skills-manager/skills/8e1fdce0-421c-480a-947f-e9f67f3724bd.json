@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e1fdce0-421c-480a-947f-e9f67f3724bd",
+  "path": "libsbml-network-modeling",
+  "path_key": "libsbml-network-modeling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/systems-biology-multiomics/libsbml-network-modeling",
+    "branch": null
+  }
+}

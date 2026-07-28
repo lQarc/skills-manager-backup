@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "283b604d-68c1-488c-8b26-23be479a0a3e",
+  "path": "esm-protein-language-model",
+  "path_key": "esm-protein-language-model",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/proteomics-protein-engineering/esm-protein-language-model",
+    "branch": null
+  }
+}

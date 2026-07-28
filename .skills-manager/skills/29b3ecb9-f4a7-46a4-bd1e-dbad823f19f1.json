@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "29b3ecb9-f4a7-46a4-bd1e-dbad823f19f1",
+  "path": "umap-learn",
+  "path_key": "umap-learn",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/scientific-computing/umap-learn",
+    "branch": null
+  }
+}

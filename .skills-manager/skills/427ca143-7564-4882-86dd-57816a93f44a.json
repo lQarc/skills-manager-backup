@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "427ca143-7564-4882-86dd-57816a93f44a",
+  "path": "geniml",
+  "path_key": "geniml",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/interval-ops/geniml",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "45b1bd99-a596-45a9-9f6e-40a270b3fe63",
+  "path": "histolab-wsi-processing",
+  "path_key": "histolab-wsi-processing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/medical-imaging/histolab-wsi-processing",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f0488be3-ba46-406b-bb71-e5e087cdc14b",
+  "path": "cobrapy-metabolic-modeling",
+  "path_key": "cobrapy-metabolic-modeling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/systems-biology-multiomics/cobrapy-metabolic-modeling",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4cff6091-33ef-4205-a973-8b1496a28bc4",
+  "path": "scvi-tools-single-cell",
+  "path_key": "scvi-tools-single-cell",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/single-cell/scvi-tools-single-cell",
+    "branch": null
+  }
+}

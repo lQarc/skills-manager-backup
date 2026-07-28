@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6d51e26a-a1b1-43ae-86d0-5a6c1bbc7112",
+  "path": "spikeinterface-electrophysiology",
+  "path_key": "spikeinterface-electrophysiology",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/scientific-computing/spikeinterface-electrophysiology",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3fa9a79c-3481-4a3a-8c1d-faceb0c49f20",
+  "path": "clinpgx-database",
+  "path_key": "clinpgx-database",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/databases/clinpgx-database",
+    "branch": null
+  }
+}

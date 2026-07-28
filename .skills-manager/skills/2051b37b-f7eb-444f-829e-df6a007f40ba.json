@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2051b37b-f7eb-444f-829e-df6a007f40ba",
+  "path": "flowio-flow-cytometry",
+  "path_key": "flowio-flow-cytometry",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/cell-biology/flowio-flow-cytometry",
+    "branch": null
+  }
+}

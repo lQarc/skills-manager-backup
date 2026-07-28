@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8cff1911-e17a-43a8-bf81-095f07036111",
+  "path": "drugbank-database-access",
+  "path_key": "drugbank-database-access",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/structural-biology-drug-discovery/drugbank-database-access",
+    "branch": null
+  }
+}

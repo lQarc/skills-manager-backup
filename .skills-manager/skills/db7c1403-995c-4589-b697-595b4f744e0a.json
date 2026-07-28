@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "db7c1403-995c-4589-b697-595b4f744e0a",
+  "path": "ensembl-database",
+  "path_key": "ensembl-database",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/databases/ensembl-database",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f97d9ab1-aa8a-47be-9c4e-8a2a7abcec23",
+  "path": "mdtraj-trajectory-analysis",
+  "path_key": "mdtraj-trajectory-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/structural-biology-drug-discovery/mdtraj-trajectory-analysis",
+    "branch": null
+  }
+}

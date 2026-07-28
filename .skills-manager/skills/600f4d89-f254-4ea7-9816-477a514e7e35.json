@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "600f4d89-f254-4ea7-9816-477a514e7e35",
+  "path": "bwa-mem2-dna-aligner",
+  "path_key": "bwa-mem2-dna-aligner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/alignment/bwa-mem2-dna-aligner",
+    "branch": null
+  }
+}

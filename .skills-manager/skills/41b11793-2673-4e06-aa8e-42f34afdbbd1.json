@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "41b11793-2673-4e06-aa8e-42f34afdbbd1",
+  "path": "omics-analysis-guide",
+  "path_key": "omics-analysis-guide",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/systems-biology-multiomics/omics-analysis-guide",
+    "branch": null
+  }
+}

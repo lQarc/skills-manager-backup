@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4c670661-4690-40f4-9ba9-817115603053",
+  "path": "molfeat-molecular-featurization",
+  "path_key": "molfeat-molecular-featurization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/structural-biology-drug-discovery/molfeat-molecular-featurization",
+    "branch": null
+  }
+}

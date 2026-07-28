@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8b0b4661-dfc7-4f82-9c1d-af77b79c8539",
+  "path": "ucsc-genome-browser",
+  "path_key": "ucsc-genome-browser",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/databases/ucsc-genome-browser",
+    "branch": null
+  }
+}

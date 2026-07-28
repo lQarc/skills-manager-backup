@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "26e281d3-1325-43c4-99cb-9f033c1da953",
+  "path": "benchling-integration",
+  "path_key": "benchling-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/lab-automation/benchling-integration",
+    "branch": null
+  }
+}

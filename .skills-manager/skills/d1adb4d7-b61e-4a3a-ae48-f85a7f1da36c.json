@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d1adb4d7-b61e-4a3a-ae48-f85a7f1da36c",
+  "path": "pdb-database",
+  "path_key": "pdb-database",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/structural-biology-drug-discovery/pdb-database",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "57b7d7fc-15b9-4e28-afe9-6def9b9496f0",
+  "path": "mofaplus-multi-omics",
+  "path_key": "mofaplus-multi-omics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/systems-biology-multiomics/mofaplus-multi-omics",
+    "branch": null
+  }
+}

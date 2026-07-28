@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5e0dac9-4db9-46ee-b3bb-43576f0c6385",
+  "path": "medchem",
+  "path_key": "medchem",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/structural-biology-drug-discovery/medchem",
+    "branch": null
+  }
+}

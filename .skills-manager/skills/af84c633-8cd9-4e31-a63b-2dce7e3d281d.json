@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af84c633-8cd9-4e31-a63b-2dce7e3d281d",
+  "path": "scanpy-scrna-seq",
+  "path_key": "scanpy-scrna-seq",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/single-cell/scanpy-scrna-seq",
+    "branch": null
+  }
+}

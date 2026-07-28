@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ba06ee8c-b38e-4dc5-9dd6-11bcd6ae5555",
+  "path": "latex-research-posters",
+  "path_key": "latex-research-posters",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/scientific-writing/latex-research-posters",
+    "branch": null
+  }
+}

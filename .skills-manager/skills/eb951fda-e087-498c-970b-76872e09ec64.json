@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eb951fda-e087-498c-970b-76872e09ec64",
+  "path": "cosmic-database",
+  "path_key": "cosmic-database",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/databases/cosmic-database",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fe3c8f47-78ed-4640-9c30-910423cbad23",
+  "path": "peer-review-methodology",
+  "path_key": "peer-review-methodology",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/scientific-writing/peer-review-methodology",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5715652d-eaa6-4a6e-8544-7ca93d6e9743",
+  "path": "fda-database",
+  "path_key": "fda-database",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/structural-biology-drug-discovery/fda-database",
+    "branch": null
+  }
+}

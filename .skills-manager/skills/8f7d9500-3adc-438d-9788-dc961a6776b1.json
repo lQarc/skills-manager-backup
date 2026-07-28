@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8f7d9500-3adc-438d-9788-dc961a6776b1",
+  "path": "muon-multiomics-singlecell",
+  "path_key": "muon-multiomics-singlecell",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/systems-biology-multiomics/muon-multiomics-singlecell",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55c10c59-816e-49bf-b4d7-d46cbe49583f",
+  "path": "adaptyv-bio",
+  "path_key": "adaptyv-bio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/proteomics-protein-engineering/adaptyv-bio",
+    "branch": null
+  }
+}

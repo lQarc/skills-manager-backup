@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "608bf829-171c-49cf-9973-6c769ffad529",
+  "path": "matlab-scientific-computing",
+  "path_key": "matlab-scientific-computing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/scientific-computing/matlab-scientific-computing",
+    "branch": null
+  }
+}

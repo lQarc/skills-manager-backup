@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "63189cd0-3708-40c2-94da-b5811ae1e5b8",
+  "path": "bioservices-multi-database",
+  "path_key": "bioservices-multi-database",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/databases/bioservices-multi-database",
+    "branch": null
+  }
+}

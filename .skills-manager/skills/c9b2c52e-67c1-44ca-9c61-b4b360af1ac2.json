@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c9b2c52e-67c1-44ca-9c61-b4b360af1ac2",
+  "path": "matchms-spectral-matching",
+  "path_key": "matchms-spectral-matching",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/proteomics-protein-engineering/matchms-spectral-matching",
+    "branch": null
+  }
+}

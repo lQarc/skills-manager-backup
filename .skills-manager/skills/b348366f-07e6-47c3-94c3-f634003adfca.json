@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b348366f-07e6-47c3-94c3-f634003adfca",
+  "path": "deepchem",
+  "path_key": "deepchem",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/structural-biology-drug-discovery/deepchem",
+    "branch": null
+  }
+}

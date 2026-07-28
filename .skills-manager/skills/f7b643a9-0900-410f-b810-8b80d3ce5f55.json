@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f7b643a9-0900-410f-b810-8b80d3ce5f55",
+  "path": "datamol-cheminformatics",
+  "path_key": "datamol-cheminformatics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/structural-biology-drug-discovery/datamol-cheminformatics",
+    "branch": null
+  }
+}

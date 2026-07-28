@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ef6d8b8-de70-4239-8eac-a2d36d3ac5ea",
+  "path": "torchdrug",
+  "path_key": "torchdrug",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/structural-biology-drug-discovery/torchdrug",
+    "branch": null
+  }
+}

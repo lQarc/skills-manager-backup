@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d1b1ced7-67af-4cb7-9dbd-c2ebc30e58a3",
+  "path": "unichem-database",
+  "path_key": "unichem-database",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/structural-biology-drug-discovery/unichem-database",
+    "branch": null
+  }
+}

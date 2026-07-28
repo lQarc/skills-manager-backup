@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ff8b7996-f748-47fa-b23c-d2c841ede817",
+  "path": "samtools-bam-processing",
+  "path_key": "samtools-bam-processing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/alignment/samtools-bam-processing",
+    "branch": null
+  }
+}

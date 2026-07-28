@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4fff87b8-5713-4d1a-b3b1-443ee07a333f",
+  "path": "scientific-literature-search",
+  "path_key": "scientific-literature-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/scientific-writing/scientific-literature-search",
+    "branch": null
+  }
+}

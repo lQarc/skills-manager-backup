@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc5ea747-ce3c-4069-baa4-a4d19453fd0d",
+  "path": "ena-database",
+  "path_key": "ena-database",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/databases/ena-database",
+    "branch": null
+  }
+}

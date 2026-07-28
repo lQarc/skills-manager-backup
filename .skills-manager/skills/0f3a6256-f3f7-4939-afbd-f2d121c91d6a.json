@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f3a6256-f3f7-4939-afbd-f2d121c91d6a",
+  "path": "homer-motif-analysis",
+  "path_key": "homer-motif-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/homer-motif-analysis",
+    "branch": null
+  }
+}

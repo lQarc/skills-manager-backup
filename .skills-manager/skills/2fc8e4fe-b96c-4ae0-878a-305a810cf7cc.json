@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2fc8e4fe-b96c-4ae0-878a-305a810cf7cc",
+  "path": "aeon",
+  "path_key": "aeon",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/scientific-computing/aeon",
+    "branch": null
+  }
+}

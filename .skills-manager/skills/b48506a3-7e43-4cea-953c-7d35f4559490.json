@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b48506a3-7e43-4cea-953c-7d35f4559490",
+  "path": "pubmed-database",
+  "path_key": "pubmed-database",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/scientific-writing/pubmed-database",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c86b726-390e-4de1-9e99-a2c2dce8d019",
+  "path": "plotly-interactive-plots",
+  "path_key": "plotly-interactive-plots",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/data-visualization/plotly-interactive-plots",
+    "branch": null
+  }
+}

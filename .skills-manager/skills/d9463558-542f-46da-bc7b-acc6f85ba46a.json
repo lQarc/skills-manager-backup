@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d9463558-542f-46da-bc7b-acc6f85ba46a",
+  "path": "napari-image-viewer",
+  "path_key": "napari-image-viewer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/cell-biology/napari-image-viewer",
+    "branch": null
+  }
+}

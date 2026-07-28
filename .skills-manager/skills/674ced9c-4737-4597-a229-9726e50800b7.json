@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "674ced9c-4737-4597-a229-9726e50800b7",
+  "path": "general-figure-guide",
+  "path_key": "general-figure-guide",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/scientific-writing/general-figure-guide",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fa2f660f-477c-4bcb-bd93-2cda5ae210ab",
+  "path": "seaborn-statistical-plots",
+  "path_key": "seaborn-statistical-plots",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/data-visualization/seaborn-statistical-plots",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "604769d3-5933-49be-85fe-f9187382e74c",
+  "path": "celltypist-cell-annotation",
+  "path_key": "celltypist-cell-annotation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/single-cell/celltypist-cell-annotation",
+    "branch": null
+  }
+}

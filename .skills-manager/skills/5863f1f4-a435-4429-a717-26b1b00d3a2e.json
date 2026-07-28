@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5863f1f4-a435-4429-a717-26b1b00d3a2e",
+  "path": "lamindb-data-management",
+  "path_key": "lamindb-data-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/systems-biology-multiomics/lamindb-data-management",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af88e500-b12b-4be5-ac1d-936ab7f1c040",
+  "path": "vaex-dataframes",
+  "path_key": "vaex-dataframes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/scientific-computing/vaex-dataframes",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b20e742-f25c-428b-9f63-122cdff2ebce",
+  "path": "bedtools-genomic-intervals",
+  "path_key": "bedtools-genomic-intervals",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/interval-ops/bedtools-genomic-intervals",
+    "branch": null
+  }
+}

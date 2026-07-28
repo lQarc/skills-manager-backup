@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a6ed0d02-f79a-4b11-86d9-43f7ef4bd316",
+  "path": "single-cell-annotation-guide",
+  "path_key": "single-cell-annotation-guide",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/single-cell/single-cell-annotation-guide",
+    "branch": null
+  }
+}

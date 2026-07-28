@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3a3fd100-4d18-4206-883a-ab033e273d0a",
+  "path": "popv-cell-annotation",
+  "path_key": "popv-cell-annotation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/single-cell/popv-cell-annotation",
+    "branch": null
+  }
+}

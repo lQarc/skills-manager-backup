@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "267eb318-2136-4576-ac03-4fb47c571995",
+  "path": "deeptools-ngs-analysis",
+  "path_key": "deeptools-ngs-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/interval-ops/deeptools-ngs-analysis",
+    "branch": null
+  }
+}

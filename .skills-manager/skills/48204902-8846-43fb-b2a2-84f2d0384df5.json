@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "48204902-8846-43fb-b2a2-84f2d0384df5",
+  "path": "deseq2-differential-expression",
+  "path_key": "deseq2-differential-expression",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/rnaseq/deseq2-differential-expression",
+    "branch": null
+  }
+}

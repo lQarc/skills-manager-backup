@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd7045f9-77cb-492a-8c6e-6b08c2a55889",
+  "path": "featurecounts-rna-counting",
+  "path_key": "featurecounts-rna-counting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/rnaseq/featurecounts-rna-counting",
+    "branch": null
+  }
+}

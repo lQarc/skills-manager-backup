@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4dd77303-89c3-4a30-a2aa-a27d5962dda0",
+  "path": "scikit-bio",
+  "path_key": "scikit-bio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/scikit-bio",
+    "branch": null
+  }
+}

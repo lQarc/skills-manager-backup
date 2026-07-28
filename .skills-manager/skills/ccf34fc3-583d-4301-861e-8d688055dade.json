@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ccf34fc3-583d-4301-861e-8d688055dade",
+  "path": "quickgo-database",
+  "path_key": "quickgo-database",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/databases/quickgo-database",
+    "branch": null
+  }
+}

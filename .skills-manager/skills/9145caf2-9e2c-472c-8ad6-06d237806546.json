@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9145caf2-9e2c-472c-8ad6-06d237806546",
+  "path": "dbsnp-database",
+  "path_key": "dbsnp-database",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/databases/dbsnp-database",
+    "branch": null
+  }
+}

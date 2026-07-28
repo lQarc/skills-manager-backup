@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b8623507-07b9-4eb7-af91-68e6be7b6945",
+  "path": "harmony-batch-correction",
+  "path_key": "harmony-batch-correction",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/single-cell/harmony-batch-correction",
+    "branch": null
+  }
+}

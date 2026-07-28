@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2acf220b-278a-4902-818b-5720b1776444",
+  "path": "nejm-figure-guide",
+  "path_key": "nejm-figure-guide",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/scientific-writing/nejm-figure-guide",
+    "branch": null
+  }
+}

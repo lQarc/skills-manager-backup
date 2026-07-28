@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7924e1ec-749b-4cf9-9123-1bf77490f21f",
+  "path": "cellchat-cell-communication",
+  "path_key": "cellchat-cell-communication",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/systems-biology-multiomics/cellchat-cell-communication",
+    "branch": null
+  }
+}

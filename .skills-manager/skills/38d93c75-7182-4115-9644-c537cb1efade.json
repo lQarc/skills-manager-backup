@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "38d93c75-7182-4115-9644-c537cb1efade",
+  "path": "uniprot-protein-database",
+  "path_key": "uniprot-protein-database",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/proteomics-protein-engineering/uniprot-protein-database",
+    "branch": null
+  }
+}

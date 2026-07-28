@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8487aa4f-70b4-421b-b29b-b9e3bdd9ea70",
+  "path": "scikit-survival-analysis",
+  "path_key": "scikit-survival-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/biostatistics/scikit-survival-analysis",
+    "branch": null
+  }
+}

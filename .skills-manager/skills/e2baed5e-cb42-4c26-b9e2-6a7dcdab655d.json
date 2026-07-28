@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e2baed5e-cb42-4c26-b9e2-6a7dcdab655d",
+  "path": "metabolomics-workbench-database",
+  "path_key": "metabolomics-workbench-database",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/proteomics-protein-engineering/metabolomics-workbench-database",
+    "branch": null
+  }
+}

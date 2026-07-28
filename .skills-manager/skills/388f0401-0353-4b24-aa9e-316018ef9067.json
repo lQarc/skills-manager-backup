@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "388f0401-0353-4b24-aa9e-316018ef9067",
+  "path": "polars-dataframes",
+  "path_key": "polars-dataframes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/scientific-computing/polars-dataframes",
+    "branch": null
+  }
+}

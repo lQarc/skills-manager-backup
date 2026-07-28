@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "50680874-b6e5-43cb-ab42-d51466710bc8",
+  "path": "pytdc-therapeutics-data-commons",
+  "path_key": "pytdc-therapeutics-data-commons",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/structural-biology-drug-discovery/pytdc-therapeutics-data-commons",
+    "branch": null
+  }
+}

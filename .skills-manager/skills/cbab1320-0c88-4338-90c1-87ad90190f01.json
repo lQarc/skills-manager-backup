@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cbab1320-0c88-4338-90c1-87ad90190f01",
+  "path": "gtopdb-database",
+  "path_key": "gtopdb-database",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/structural-biology-drug-discovery/gtopdb-database",
+    "branch": null
+  }
+}

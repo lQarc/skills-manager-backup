@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3dc4ff6-672a-4160-8bed-17a58a98b3bd",
+  "path": "rowan",
+  "path_key": "rowan",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/structural-biology-drug-discovery/rowan",
+    "branch": null
+  }
+}

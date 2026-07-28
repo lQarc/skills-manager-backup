@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "acfb4976-4981-42b1-abb0-cd17ebc945a6",
+  "path": "cancer-research-figure-guide",
+  "path_key": "cancer-research-figure-guide",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/scientific-writing/cancer-research-figure-guide",
+    "branch": null
+  }
+}

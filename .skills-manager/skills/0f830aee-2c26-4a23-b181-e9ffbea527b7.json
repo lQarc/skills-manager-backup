@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f830aee-2c26-4a23-b181-e9ffbea527b7",
+  "path": "cellxgene-census",
+  "path_key": "cellxgene-census",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/single-cell/cellxgene-census",
+    "branch": null
+  }
+}

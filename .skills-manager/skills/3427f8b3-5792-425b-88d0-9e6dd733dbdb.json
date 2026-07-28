@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3427f8b3-5792-425b-88d0-9e6dd733dbdb",
+  "path": "maxquant-proteomics",
+  "path_key": "maxquant-proteomics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/proteomics-protein-engineering/maxquant-proteomics",
+    "branch": null
+  }
+}

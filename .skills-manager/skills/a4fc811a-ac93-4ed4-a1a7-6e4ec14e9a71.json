@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4fc811a-ac93-4ed4-a1a7-6e4ec14e9a71",
+  "path": "matplotlib-scientific-plotting",
+  "path_key": "matplotlib-scientific-plotting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/data-visualization/matplotlib-scientific-plotting",
+    "branch": null
+  }
+}

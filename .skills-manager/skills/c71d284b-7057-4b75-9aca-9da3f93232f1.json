@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c71d284b-7057-4b75-9aca-9da3f93232f1",
+  "path": "bcftools-variant-manipulation",
+  "path_key": "bcftools-variant-manipulation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/variant/bcftools-variant-manipulation",
+    "branch": null
+  }
+}

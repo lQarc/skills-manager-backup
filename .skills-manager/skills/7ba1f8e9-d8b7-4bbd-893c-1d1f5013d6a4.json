@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7ba1f8e9-d8b7-4bbd-893c-1d1f5013d6a4",
+  "path": "snpeff-variant-annotation",
+  "path_key": "snpeff-variant-annotation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/genomics-bioinformatics/variant/snpeff-variant-annotation",
+    "branch": null
+  }
+}

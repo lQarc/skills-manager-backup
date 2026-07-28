@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "33c715d8-1d0b-4e5f-80b7-710af412939f",
+  "path": "rdkit-cheminformatics",
+  "path_key": "rdkit-cheminformatics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/structural-biology-drug-discovery/rdkit-cheminformatics",
+    "branch": null
+  }
+}

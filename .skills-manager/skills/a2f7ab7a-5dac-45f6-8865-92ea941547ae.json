@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a2f7ab7a-5dac-45f6-8865-92ea941547ae",
+  "path": "biorxiv-database",
+  "path_key": "biorxiv-database",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
+    "subpath": "skills/scientific-writing/biorxiv-database",
+    "branch": null
+  }
+}
