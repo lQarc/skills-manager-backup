@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f4f1e3b4-c55f-48c0-bdff-f41a8f9f9a19",
+  "path": "office-academic-skill",
+  "path_key": "office-academic-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

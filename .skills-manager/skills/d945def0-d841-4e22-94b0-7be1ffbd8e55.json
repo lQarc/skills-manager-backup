@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d945def0-d841-4e22-94b0-7be1ffbd8e55",
+  "path": "research-writing-skill",
+  "path_key": "research-writing-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c55d8d5e-250c-4f10-9058-207709f5dd0c",
+  "path": "scientific-toolkit-skill",
+  "path_key": "scientific-toolkit-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
