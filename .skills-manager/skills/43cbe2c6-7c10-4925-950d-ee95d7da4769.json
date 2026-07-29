@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "43cbe2c6-7c10-4925-950d-ee95d7da4769",
+  "path": "nature-paper2ppt",
+  "path_key": "nature-paper2ppt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Yuan1z0825/nature-skills",
+    "subpath": "skills/nature-paper2ppt",
+    "branch": null
+  }
+}

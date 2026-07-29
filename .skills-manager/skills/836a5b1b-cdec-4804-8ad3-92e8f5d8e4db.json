@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "836a5b1b-cdec-4804-8ad3-92e8f5d8e4db",
+  "path": "nature-polishing",
+  "path_key": "nature-polishing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Yuan1z0825/nature-skills",
+    "subpath": "skills/nature-polishing",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be4376cd-cf4d-4d65-b01e-ce3c85b917e0",
+  "path": "nature-citation",
+  "path_key": "nature-citation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Yuan1z0825/nature-skills",
+    "subpath": "skills/nature-citation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1c8bb28c-362e-4500-b87b-c852364e15db",
+  "path": "nature-figure",
+  "path_key": "nature-figure",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Yuan1z0825/nature-skills",
+    "subpath": "skills/nature-figure",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6e0680dc-3209-497e-92b3-06501a9f441b",
+  "path": "nature-downloader",
+  "path_key": "nature-downloader",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Yuan1z0825/nature-skills",
+    "subpath": "skills/nature-downloader",
+    "branch": null
+  }
+}

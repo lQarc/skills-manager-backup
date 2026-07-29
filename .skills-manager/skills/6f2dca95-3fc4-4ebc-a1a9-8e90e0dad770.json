@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6f2dca95-3fc4-4ebc-a1a9-8e90e0dad770",
+  "path": "nature-data",
+  "path_key": "nature-data",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Yuan1z0825/nature-skills",
+    "subpath": "skills/nature-data",
+    "branch": null
+  }
+}

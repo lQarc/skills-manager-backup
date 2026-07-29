@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eee16fcb-0d16-4ddb-92bb-94c885e124f0",
+  "path": "nature-ref-verifier",
+  "path_key": "nature-ref-verifier",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Yuan1z0825/nature-skills",
+    "subpath": "skills/nature-ref-verifier",
+    "branch": null
+  }
+}

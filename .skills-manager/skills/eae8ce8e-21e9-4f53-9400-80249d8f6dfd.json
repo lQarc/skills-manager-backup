@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eae8ce8e-21e9-4f53-9400-80249d8f6dfd",
+  "path": "nature-experiment-log",
+  "path_key": "nature-experiment-log",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Yuan1z0825/nature-skills",
+    "subpath": "skills/nature-experiment-log",
+    "branch": null
+  }
+}

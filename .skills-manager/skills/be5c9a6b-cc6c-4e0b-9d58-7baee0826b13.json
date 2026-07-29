@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be5c9a6b-cc6c-4e0b-9d58-7baee0826b13",
+  "path": "nature-academic-search",
+  "path_key": "nature-academic-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Yuan1z0825/nature-skills",
+    "subpath": "skills/nature-academic-search",
+    "branch": null
+  }
+}

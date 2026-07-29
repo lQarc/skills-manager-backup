@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f18b7a44-1472-4797-8e9d-b3ef7aa13690",
+  "path": "nature-literature-pipeline",
+  "path_key": "nature-literature-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Yuan1z0825/nature-skills",
+    "subpath": "skills/nature-literature-pipeline",
+    "branch": null
+  }
+}

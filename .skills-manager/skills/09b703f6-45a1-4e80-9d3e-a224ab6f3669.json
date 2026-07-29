@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "09b703f6-45a1-4e80-9d3e-a224ab6f3669",
+  "path": "nature-reviewer",
+  "path_key": "nature-reviewer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Yuan1z0825/nature-skills",
+    "subpath": "skills/nature-reviewer",
+    "branch": null
+  }
+}
