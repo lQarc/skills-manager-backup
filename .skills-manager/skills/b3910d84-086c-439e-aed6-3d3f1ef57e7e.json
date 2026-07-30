@@ -4,7 +4,9 @@
   "path": "salmon-rna-quantification",
   "path_key": "salmon-rna-quantification",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "rnaseq"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",

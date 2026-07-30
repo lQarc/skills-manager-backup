@@ -4,7 +4,9 @@
   "path": "gseapy-gene-enrichment",
   "path_key": "gseapy-gene-enrichment",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "rnaseq"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",

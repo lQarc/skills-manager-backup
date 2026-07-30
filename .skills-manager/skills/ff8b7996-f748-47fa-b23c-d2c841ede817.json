@@ -4,7 +4,9 @@
   "path": "samtools-bam-processing",
   "path_key": "samtools-bam-processing",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "alignment"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",

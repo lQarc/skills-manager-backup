@@ -4,7 +4,9 @@
   "path": "clinpgx-database",
   "path_key": "clinpgx-database",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "databases"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",

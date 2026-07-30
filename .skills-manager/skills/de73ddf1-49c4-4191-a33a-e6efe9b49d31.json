@@ -4,7 +4,9 @@
   "path": "etetoolkit",
   "path_key": "etetoolkit",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "etetoolkit"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",

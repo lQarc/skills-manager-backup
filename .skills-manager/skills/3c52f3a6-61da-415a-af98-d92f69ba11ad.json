@@ -4,7 +4,9 @@
   "path": "fastp-fastq-preprocessing",
   "path_key": "fastp-fastq-preprocessing",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "qc"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",

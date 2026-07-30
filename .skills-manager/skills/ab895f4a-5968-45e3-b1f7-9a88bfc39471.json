@@ -4,7 +4,9 @@
   "path": "regulomedb-database",
   "path_key": "regulomedb-database",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "databases"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",

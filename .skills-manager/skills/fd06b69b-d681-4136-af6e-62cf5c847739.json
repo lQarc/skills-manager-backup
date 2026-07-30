@@ -4,7 +4,9 @@
   "path": "emdb-database",
   "path_key": "emdb-database",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "databases"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",

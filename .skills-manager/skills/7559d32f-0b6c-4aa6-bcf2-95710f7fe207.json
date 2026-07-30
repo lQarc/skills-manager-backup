@@ -4,7 +4,9 @@
   "path": "pydeseq2-differential-expression",
   "path_key": "pydeseq2-differential-expression",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "rnaseq"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",

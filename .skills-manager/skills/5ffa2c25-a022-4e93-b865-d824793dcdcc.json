@@ -4,7 +4,9 @@
   "path": "arboreto-grn-inference",
   "path_key": "arboreto-grn-inference",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "基因调控网络推断"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",

@@ -4,7 +4,10 @@
   "path": "busco-status-interpretation",
   "path_key": "busco-status-interpretation",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "annotation",
+    "qc"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",

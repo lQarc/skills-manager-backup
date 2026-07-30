@@ -4,7 +4,9 @@
   "path": "ucsc-genome-browser",
   "path_key": "ucsc-genome-browser",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "databases"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",

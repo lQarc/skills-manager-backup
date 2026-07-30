@@ -4,7 +4,9 @@
   "path": "ddinter-database",
   "path_key": "ddinter-database",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "databases"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",

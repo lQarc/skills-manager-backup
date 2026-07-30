@@ -4,7 +4,9 @@
   "path": "multiqc-qc-reports",
   "path_key": "multiqc-qc-reports",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "qc"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",

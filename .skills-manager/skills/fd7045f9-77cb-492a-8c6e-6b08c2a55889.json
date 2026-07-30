@@ -4,7 +4,9 @@
   "path": "featurecounts-rna-counting",
   "path_key": "featurecounts-rna-counting",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "rnaseq"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",

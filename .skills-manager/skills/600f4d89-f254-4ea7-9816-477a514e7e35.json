@@ -4,7 +4,9 @@
   "path": "bwa-mem2-dna-aligner",
   "path_key": "bwa-mem2-dna-aligner",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "alignment"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",

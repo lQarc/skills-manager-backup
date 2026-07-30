@@ -4,7 +4,9 @@
   "path": "biopython-sequence-analysis",
   "path_key": "biopython-sequence-analysis",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "序列分析"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",

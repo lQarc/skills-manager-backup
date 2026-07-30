@@ -4,7 +4,9 @@
   "path": "bakta-genome-annotation",
   "path_key": "bakta-genome-annotation",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "annotation"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",

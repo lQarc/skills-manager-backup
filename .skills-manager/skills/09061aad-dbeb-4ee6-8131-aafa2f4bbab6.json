@@ -4,7 +4,9 @@
   "path": "biopython-molecular-biology",
   "path_key": "biopython-molecular-biology",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "分子生物学"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",

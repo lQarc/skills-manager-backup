@@ -4,7 +4,9 @@
   "path": "roary-pangenome",
   "path_key": "roary-pangenome",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "annotation"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
