@@ -4,7 +4,9 @@
   "path": "cnvkit-copy-number",
   "path_key": "cnvkit-copy-number",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "variant"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",

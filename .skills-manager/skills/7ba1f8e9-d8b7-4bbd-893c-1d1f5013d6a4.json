@@ -4,7 +4,9 @@
   "path": "snpeff-variant-annotation",
   "path_key": "snpeff-variant-annotation",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "variant"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",

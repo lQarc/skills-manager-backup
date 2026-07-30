@@ -4,7 +4,9 @@
   "path": "gatk-variant-calling",
   "path_key": "gatk-variant-calling",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "variant"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",

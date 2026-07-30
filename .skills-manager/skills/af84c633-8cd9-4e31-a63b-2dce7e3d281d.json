@@ -4,7 +4,9 @@
   "path": "scanpy-scrna-seq",
   "path_key": "scanpy-scrna-seq",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "single-cell"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",

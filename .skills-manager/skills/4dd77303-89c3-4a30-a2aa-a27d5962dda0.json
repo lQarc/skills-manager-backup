@@ -4,7 +4,9 @@
   "path": "scikit-bio",
   "path_key": "scikit-bio",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "scikit-bio"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",

@@ -4,7 +4,9 @@
   "path": "scvi-tools-single-cell",
   "path_key": "scvi-tools-single-cell",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "single-cell"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",

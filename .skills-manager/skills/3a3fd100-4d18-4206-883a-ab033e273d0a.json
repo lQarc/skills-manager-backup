@@ -4,7 +4,9 @@
   "path": "popv-cell-annotation",
   "path_key": "popv-cell-annotation",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "single-cell"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",

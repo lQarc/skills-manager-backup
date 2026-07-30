@@ -4,7 +4,9 @@
   "path": "harmony-batch-correction",
   "path_key": "harmony-batch-correction",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "single-cell"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
