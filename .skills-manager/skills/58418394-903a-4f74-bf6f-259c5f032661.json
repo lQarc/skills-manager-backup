@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "58418394-903a-4f74-bf6f-259c5f032661",
+  "path": "bulk-rnaseq",
+  "path_key": "bulk-rnaseq",
+  "enabled": true,
+  "tags": [
+    "Bulk-rnaseq"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/bulk-rnaseq",
+    "subpath": "skills/bulk-rnaseq",
+    "branch": "main"
+  }
+}
