@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "6dc5f3cb-1125-4fc2-9956-5abfe135c33a",
+  "path": "academic-humanizer",
+  "path_key": "academic-humanizer",
+  "enabled": true,
+  "tags": [
+    "去AI味"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/AIScientists-Dev/academic-humanizer",
+    "subpath": null,
+    "branch": null
+  }
+}
