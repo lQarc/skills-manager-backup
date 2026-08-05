@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "d8f0fd47-3dc1-4c2a-8a86-d60fb3039830",
+  "path": "scientific-visualization",
+  "path_key": "scientific-visualization",
+  "enabled": true,
+  "tags": [
+    "数据可视化"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/lyoqinn/scientific-agent-skills/tree/main/skills/scientific-visualization",
+    "subpath": "skills/scientific-visualization",
+    "branch": "main"
+  }
+}

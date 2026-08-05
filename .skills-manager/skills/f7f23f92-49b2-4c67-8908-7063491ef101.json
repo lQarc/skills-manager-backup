@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "f7f23f92-49b2-4c67-8908-7063491ef101",
+  "path": "statistical-analysis",
+  "path_key": "statistical-analysis",
+  "enabled": true,
+  "tags": [
+    "统计分析"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/lyoqinn/scientific-agent-skills/tree/main/skills/statistical-analysis",
+    "subpath": "skills/statistical-analysis",
+    "branch": "main"
+  }
+}
