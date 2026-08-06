@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "scenario_id": "87a9db59-f5a0-4534-a3f6-dd4f9a1f1252",
-  "name": "Default",
+  "name": "写论文",
   "description": "Default startup scenario",
-  "icon": null,
+  "icon": "briefcase",
   "sort_order": 0
 }
