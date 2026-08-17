@@ -4,7 +4,9 @@
   "path": "grilling",
   "path_key": "grilling",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "思路"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/mattpocock/skills/tree/main/skills/productivity/grilling",
