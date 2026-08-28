@@ -4,6 +4,7 @@
   "skill_id": "ec69845a-ead9-4cfc-9364-d8a83ad0ca9f",
   "sort_order": 0,
   "tools": {
+    "claude_code": true,
     "codex": true
   }
 }
