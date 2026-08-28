@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "scenario_id": "6cc31613-0d2b-4b13-9e40-b415678091a4",
+  "name": "通用",
+  "description": "Default startup scenario",
+  "icon": "briefcase",
+  "sort_order": 0
+}
