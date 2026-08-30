@@ -4,7 +4,9 @@
   "skill_id": "ed002daa-5550-4f3a-bcfc-fe06ed8a2a40",
   "sort_order": 3,
   "tools": {
+    "antigravity": true,
     "claude_code": true,
-    "codex": true
+    "codex": true,
+    "gemini_cli": true
   }
 }
