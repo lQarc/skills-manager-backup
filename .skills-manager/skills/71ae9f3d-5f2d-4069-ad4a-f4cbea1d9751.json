@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "71ae9f3d-5f2d-4069-ad4a-f4cbea1d9751",
+  "path": "lark-skill-maker",
+  "path_key": "lark-skill-maker",
+  "enabled": true,
+  "tags": [
+    "飞书"
+  ],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "82c422a8-9911-4b7d-b32a-e6a4011aeb6d",
+  "path": "lark-event",
+  "path_key": "lark-event",
+  "enabled": true,
+  "tags": [
+    "飞书"
+  ],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

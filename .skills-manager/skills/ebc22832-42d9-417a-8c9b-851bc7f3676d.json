@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "ebc22832-42d9-417a-8c9b-851bc7f3676d",
+  "path": "lark-drive",
+  "path_key": "lark-drive",
+  "enabled": true,
+  "tags": [
+    "飞书"
+  ],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

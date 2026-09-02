@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "63b55a1e-6e01-4beb-b471-281b070da6f1",
+  "path": "lark-doc",
+  "path_key": "lark-doc",
+  "enabled": true,
+  "tags": [
+    "飞书"
+  ],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

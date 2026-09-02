@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c6e9cde-2aae-4e84-806a-213737e5cf46",
+  "path": "lark-vc-agent",
+  "path_key": "lark-vc-agent",
+  "enabled": true,
+  "tags": [
+    "飞书"
+  ],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

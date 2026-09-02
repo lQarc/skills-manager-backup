@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "2eb576cf-bec2-4c10-b9af-ea3c07490536",
+  "path": "lark-contact",
+  "path_key": "lark-contact",
+  "enabled": true,
+  "tags": [
+    "飞书"
+  ],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

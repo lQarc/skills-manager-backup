@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "afe4f54c-1857-468e-a87e-5df191f31287",
+  "path": "lark-calendar",
+  "path_key": "lark-calendar",
+  "enabled": true,
+  "tags": [
+    "飞书"
+  ],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

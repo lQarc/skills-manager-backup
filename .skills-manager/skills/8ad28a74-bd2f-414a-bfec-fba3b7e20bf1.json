@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ad28a74-bd2f-414a-bfec-fba3b7e20bf1",
+  "path": "lark-base",
+  "path_key": "lark-base",
+  "enabled": true,
+  "tags": [
+    "飞书"
+  ],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

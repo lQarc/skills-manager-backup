@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d4b4f96-079a-4256-8d43-bb0660c5ac1b",
+  "path": "lark-openapi-explorer",
+  "path_key": "lark-openapi-explorer",
+  "enabled": true,
+  "tags": [
+    "飞书"
+  ],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

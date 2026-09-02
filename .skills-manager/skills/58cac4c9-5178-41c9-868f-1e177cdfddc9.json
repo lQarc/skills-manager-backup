@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "58cac4c9-5178-41c9-868f-1e177cdfddc9",
+  "path": "lark-attendance",
+  "path_key": "lark-attendance",
+  "enabled": true,
+  "tags": [
+    "飞书"
+  ],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

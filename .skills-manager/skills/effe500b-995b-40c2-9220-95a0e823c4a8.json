@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "effe500b-995b-40c2-9220-95a0e823c4a8",
+  "path": "lark-minutes",
+  "path_key": "lark-minutes",
+  "enabled": true,
+  "tags": [
+    "飞书"
+  ],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

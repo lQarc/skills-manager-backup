@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "22dd1b93-f3f6-4ad1-832d-c6e4eacabb9a",
+  "path": "lark-workflow-meeting-summary",
+  "path_key": "lark-workflow-meeting-summary",
+  "enabled": true,
+  "tags": [
+    "飞书"
+  ],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

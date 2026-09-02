@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "c87d336f-f43b-4af6-8517-66d157466f6b",
+  "path": "lark-meeting",
+  "path_key": "lark-meeting",
+  "enabled": true,
+  "tags": [
+    "飞书"
+  ],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

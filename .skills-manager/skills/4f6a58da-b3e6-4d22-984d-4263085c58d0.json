@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "4f6a58da-b3e6-4d22-984d-4263085c58d0",
+  "path": "lark-note",
+  "path_key": "lark-note",
+  "enabled": true,
+  "tags": [
+    "飞书"
+  ],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

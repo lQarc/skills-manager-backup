@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "67c20444-ae75-4c9b-a342-a6904d0e6b0a",
+  "path": "lark-workflow-standup-report",
+  "path_key": "lark-workflow-standup-report",
+  "enabled": true,
+  "tags": [
+    "飞书"
+  ],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
