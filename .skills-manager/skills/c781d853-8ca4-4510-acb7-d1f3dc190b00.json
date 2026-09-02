@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "c781d853-8ca4-4510-acb7-d1f3dc190b00",
+  "path": "beautiful-feishu-whiteboard",
+  "path_key": "beautiful-feishu-whiteboard",
+  "enabled": true,
+  "tags": [
+    "飞书"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/zarazhangrui/beautiful-feishu-whiteboard",
+    "subpath": null,
+    "branch": null
+  }
+}
