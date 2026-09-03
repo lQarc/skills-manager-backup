@@ -4,7 +4,9 @@
   "path": "nature-figure-guide",
   "path_key": "nature-figure-guide",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "数据可视化"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/jaechang-hits/SciAgent-Skills",
