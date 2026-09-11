@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1028e24b-a551-4bcf-ae28-4780f4e3ab59",
+  "path": "i-have-adhd",
+  "path_key": "i-have-adhd",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/lyoqinn/i-have-adhd/tree/main/skills/i-have-adhd",
+    "subpath": "skills/i-have-adhd",
+    "branch": "main"
+  }
+}
