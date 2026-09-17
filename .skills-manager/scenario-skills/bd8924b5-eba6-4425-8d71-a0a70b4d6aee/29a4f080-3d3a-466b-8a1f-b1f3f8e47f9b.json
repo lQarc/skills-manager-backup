@@ -5,7 +5,7 @@
   "sort_order": 2,
   "tools": {
     "codex": false,
-    "github_copilot": true,
-    "kimi": true
+    "github_copilot": false,
+    "kimi": false
   }
 }
